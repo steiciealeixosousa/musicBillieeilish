@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Descubra o Som das Cores</title>
+    <style>
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('fundo.png') no-repeat center center;
+            background-size: cover;
+            z-index: -1;
+            background-position: center;
+            background-attachment: fixed;
+            height: 100vh;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            margin-top: 20px;
+        }
+
+        .conteudo {
+            padding: 40px;
+            display: flex; /* Usando flexbox para alinhar os fieldset horizontalmente */
+            flex-wrap: nowrap; /* Não permitir quebra para a próxima linha */
+            gap: 20px;
+            justify-content: flex-start; /* Alinha os items no início do eixo X */
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        fieldset {
+            width: 300px; /* Definindo uma largura fixa para os fieldset */
+            min-height: 200px;
+            border-radius: 10px;
+            padding: 15px;
+            transition: 0.3s;
+        }
+
+        fieldset:hover {
+            transform: scale(1.05);
+        }
+
+        /* Responsivo: empilhar os fieldset verticalmente e permitir rolagem vertical em telas pequenas */
+        @media (max-width: 768px) {
+            .conteudo {
+                display: block; /* Empilhar os fieldset verticalmente */
+                max-height: 100vh; /* Limitar a altura */
+                overflow-y: auto; /* Ativar rolagem vertical */
+                padding: 10px;
+            }
+
+            fieldset {
+                width: 80%;
+                margin-bottom: 15px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <h1>Descubra o Som das Cores</h1>
+        <div class="conteudo">
+            <fieldset style="background-color: #f7f7f7af;">
+                <legend>🎧 1. bad guy</legend>
+                <p>
+                    <br>das músicas mais conhecidas de Billie.
+                    <br>Traz um ritmo ousado, com batida marcante e letra irônica
+                    <br>sobre papéis de poder e personalidade.
+                    <br>É sombria e divertida ao mesmo tempo.
+                    <br>
+                    🟡 Gênero: pop alternativo/eletrônico
+                </p>
+            </fieldset>
+            <fieldset style="background-color: #f2efe797;">
+                <legend>👻 4. bury a friend</legend>
+                <P>
+                    <br>Essa música tem um estilo misterioso e experimental,
+                    <br>com sons e vocais estranhos. A letra sugere medos internos e lutas pessoais,
+                    <br>como se fosse contada por um "monstro".
+                    <br>
+                    🔴 Gênero: dark pop/industrial
+                </P>
+            </fieldset>
+            <fieldset style="background-color: #deab8495;">
+                <legend>🔥 All the Good Girls Go to Hell</legend>
+                <p>Crítica ambiental e religiosa, com melodias cativantes.</p>
+            </fieldset>
+            <fieldset style="background-color: #ff828282;">
+                <legend>📺 My Strange Addiction</legend>
+                <p>Referências à série "The Office", explorando obsessões e desejos.</p>
+            </fieldset>
+            <fieldset style="background-color: #6f826a9c;">
+                <legend>🧍 Therefore I Am</legend>
+                <p>Afirmação de identidade e rejeição de críticas.</p>
+            </fieldset>
+            <fieldset style="background-color: #bbd8a390;">
+                <legend>🍽️ Lunch</legend>
+                <P>Celebrando o amor entre mulheres, com letras explícitas.</P>
+            </fieldset>
+        </div>
+    </div>
+
+</body>
+</html>
